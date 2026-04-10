@@ -22,7 +22,7 @@ public class Main {
 
         sc.close();
 
-        // inorder (lo pide el enunciado)
+        
         tree.inorder();
 
         System.out.println("---- Traduccion ----");
