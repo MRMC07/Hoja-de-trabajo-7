@@ -1,0 +1,15 @@
+public class Test {
+    public static void main(String[] args) {
+
+        BinaryTree<Association<String, String>> tree = new BinaryTree<>();
+
+        tree.insert(new Association<>("chien", "perro"));
+        tree.insert(new Association<>("chat", "gato"));
+
+        System.out.println(tree.search("chien")); 
+        System.out.println(tree.search("chat"));  
+
+        
+        System.out.println(tree.search("maison")); 
+    }
+}
